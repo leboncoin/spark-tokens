@@ -1,0 +1,11 @@
+{
+  "component": {
+    "$type": "dimension",
+    "button": {
+      "radius": {
+        "$value": "{radius.lg}",
+        "$description": "Default button radius"
+      }
+    }
+  }
+}

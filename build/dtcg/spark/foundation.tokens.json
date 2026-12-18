@@ -1,0 +1,999 @@
+{
+  "radius": {
+    "$type": "dimension",
+    "full": {
+      "$value": {
+        "value": 99999,
+        "unit": "px"
+      },
+      "$description": "Fully rounded (pill shape)"
+    },
+    "lg": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "none": {
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      }
+    },
+    "sm": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    },
+    "xl": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    }
+  },
+  "spacing": {
+    "$type": "dimension",
+    "2xl": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      }
+    },
+    "3xl": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      }
+    },
+    "lg": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "none": {
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      }
+    },
+    "sm": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    },
+    "xl": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    }
+  },
+  "borderWidth": {
+    "$type": "dimension",
+    "lg": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      }
+    },
+    "none": {
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      }
+    },
+    "sm": {
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      }
+    },
+    "xl": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    }
+  },
+  "opacity": {
+    "$type": "number",
+    "dim1": {
+      "$value": 0.72
+    },
+    "dim2": {
+      "$value": 0.56
+    },
+    "dim3": {
+      "$value": 0.4
+    },
+    "dim4": {
+      "$value": 0.16
+    },
+    "dim5": {
+      "$value": 0.08
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "base": {
+        "$value": "Nunito Sans"
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": {
+        "$value": 400
+      },
+      "bold": {
+        "$value": 700
+      }
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "action": {
+      "body1Link": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        },
+        "$description": "Content base text Links",
+        "$extensions": {
+          "com.leboncoin.spark": {
+            "textDecoration": "underline"
+          }
+        }
+      },
+      "body1LinkHighlight": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        },
+        "$description": "Content base text links highlighted",
+        "$extensions": {
+          "com.leboncoin.spark": {
+            "textDecoration": "underline"
+          }
+        }
+      },
+      "body2Link": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4286
+        },
+        "$description": "Content base text low hierarchy links",
+        "$extensions": {
+          "com.leboncoin.spark": {
+            "textDecoration": "underline"
+          }
+        }
+      },
+      "body2LinkHighlight": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4286
+        },
+        "$description": "Content base text low hierarchy highlight",
+        "$extensions": {
+          "com.leboncoin.spark": {
+            "textDecoration": "underline"
+          }
+        }
+      },
+      "callout": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        },
+        "$description": "Call to actions"
+      },
+      "captionLink": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.3333
+        },
+        "$description": "Support or error texts with a link",
+        "$extensions": {
+          "com.leboncoin.spark": {
+            "textDecoration": "underline"
+          }
+        }
+      },
+      "captionLinkHighlight": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.3333
+        },
+        "$description": "Support or error texts with a link highlighted",
+        "$extensions": {
+          "com.leboncoin.spark": {
+            "textDecoration": "underline"
+          }
+        }
+      }
+    },
+    "content": {
+      "body1": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        },
+        "$description": "Content base text"
+      },
+      "body1Highlight": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        },
+        "$description": "Content base text highlighted"
+      },
+      "body2": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4286
+        },
+        "$description": "Content base text low hierarchy"
+      },
+      "body2Highlight": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4286
+        },
+        "$description": "Content base text low hierarchy highlighted"
+      },
+      "caption": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.3333
+        },
+        "$description": "Suport text or error texts"
+      },
+      "captionHighlight": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.3333
+        },
+        "$description": "Support texts or error texts highlighted"
+      },
+      "small": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 10,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.regular}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4
+        },
+        "$description": "Legal text, App bar labels"
+      },
+      "smallHighlight": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 10,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4
+        },
+        "$description": "Legal texts, App bar labels highllighted"
+      }
+    },
+    "title": {
+      "display1": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 40,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4
+        },
+        "$description": "Reserved for short/important large text"
+      },
+      "display2": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 32,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.375
+        },
+        "$description": "Reserved for short/important medium text"
+      },
+      "display3": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 24,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.3333
+        },
+        "$description": "Reserved for short/important small text"
+      },
+      "display1Expanded": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 48,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.3333
+        },
+        "$description": "Reserved for short/important large text\n⚠️ Only for Layout Expanded",
+        "$deprecated": "Marked deprecated in Figma"
+      },
+      "display2Expanded": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 40,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4
+        },
+        "$description": "Reserved for short/important medium text\n⚠️ Only for Layout Expanded",
+        "$deprecated": "Marked deprecated in Figma"
+      },
+      "display3Expanded": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 32,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.375
+        },
+        "$description": "Reserved for short/important small text\n⚠️ Only for Layout Expanded",
+        "$deprecated": "Marked deprecated in Figma"
+      },
+      "headline1Expanded": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 24,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.3333
+        },
+        "$description": "High-emphasis large text\n⚠️ Only for Layout Expanded",
+        "$deprecated": "Marked deprecated in Figma"
+      },
+      "headline2Expanded": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 20,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4
+        },
+        "$description": "High-emphasis medium text\n⚠️ Only for Layout Expanded",
+        "$deprecated": "Marked deprecated in Figma"
+      },
+      "subheadExpanded": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        },
+        "$description": "High-emphasis small text\n⚠️ Only for Layout Expanded",
+        "$deprecated": "Marked deprecated in Figma"
+      },
+      "headline1": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 20,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.4
+        },
+        "$description": "High-emphasis large text"
+      },
+      "headline2": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.3333
+        },
+        "$description": "High-emphasis medium text"
+      },
+      "subhead": {
+        "$value": {
+          "fontFamily": "{font.family.base}",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "fontWeight": "{font.weight.bold}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": 1.5
+        },
+        "$description": "High-emphasis small text"
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "default": {
+      "$value": {
+        "color": "{color.shadow}",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 8,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "2xl": {
+      "$value": {
+        "color": "{color.shadow}",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 25,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 25,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "lg": {
+      "$value": {
+        "color": "{color.shadow}",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 8,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 16,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "md": {
+      "$value": {
+        "color": "{color.shadow}",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 6,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 12,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "sm": {
+      "$value": {
+        "color": "{color.shadow}",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 2,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "xl": {
+      "$value": {
+        "color": "{color.shadow}",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 12,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 24,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "focusRing": {
+      "$value": [
+        {
+          "color": "{color.focus.ring2}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 0,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 4,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "{color.focus.ring1}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 0,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 2,
+            "unit": "px"
+          }
+        }
+      ]
+    }
+  },
+  "grid": {
+    "android": {
+      "mobileLandscape": {
+        "columns": {
+          "$type": "number",
+          "$value": 6
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 72,
+            "unit": "px"
+          }
+        }
+      },
+      "mobilePortrait": {
+        "columns": {
+          "$type": "number",
+          "$value": 4
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{spacing.lg}"
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 70,
+            "unit": "px"
+          }
+        }
+      },
+      "tabletPortrait": {
+        "columns": {
+          "$type": "number",
+          "$value": 8
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 72,
+            "unit": "px"
+          }
+        }
+      }
+    },
+    "ios": {
+      "mobileLandscape": {
+        "columns": {
+          "$type": "number",
+          "$value": 8
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 75,
+            "unit": "px"
+          }
+        }
+      },
+      "mobilePortrait": {
+        "columns": {
+          "$type": "number",
+          "$value": 4
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{spacing.lg}"
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 74,
+            "unit": "px"
+          }
+        }
+      },
+      "tabletPortrait": {
+        "columns": {
+          "$type": "number",
+          "$value": 8
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 72,
+            "unit": "px"
+          }
+        }
+      }
+    },
+    "web": {
+      "desktop": {
+        "columns": {
+          "$type": "number",
+          "$value": 12
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{spacing.xl}"
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 63,
+            "unit": "px"
+          }
+        }
+      },
+      "mobileLandscape": {
+        "columns": {
+          "$type": "number",
+          "$value": 6
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 72,
+            "unit": "px"
+          }
+        }
+      },
+      "mobilePortrait": {
+        "columns": {
+          "$type": "number",
+          "$value": 4
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{spacing.lg}"
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 70,
+            "unit": "px"
+          }
+        }
+      },
+      "tablet": {
+        "columns": {
+          "$type": "number",
+          "$value": 8
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        },
+        "columnWidth": {
+          "$type": "dimension",
+          "$value": {
+            "value": 72,
+            "unit": "px"
+          }
+        }
+      }
+    }
+  }
+}

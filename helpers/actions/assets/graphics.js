@@ -4,6 +4,27 @@ const iosImageset = require("../ios/imagesets");
 const androidVector = require("../android/vector");
 
 /**
+ * Nests the resolved token values by path for the SVG templates, for example
+ * `color.main` is "#ec5a13" and `borderWidth.md` is 2 (pixels).
+ */
+function templateData(dictionary) {
+  const data = {};
+  dictionary.allTokens.forEach((token) => {
+    const value = token.$value;
+    const leaf =
+      value && typeof value === `object` && value.unit === `px`
+        ? value.value
+        : value;
+    let node = data;
+    token.path.slice(0, -1).forEach((segment) => {
+      node = node[segment] = node[segment] || {};
+    });
+    node[token.path[token.path.length - 1]] = leaf;
+  });
+  return data;
+}
+
+/**
  * This is a custom [Style Dictionary action](https://amzn.github.io/style-dictionary/#/actions)
  * that will generate all of the graphics for each platform (android, ios, web) based on
  * the SVG tokens defined in our Style Dictionary.
@@ -15,26 +36,29 @@ module.exports = {
   do: (dictionary, config) => {
     const { androidPath, iosPath, buildPath, mode } = config;
 
-    dictionary.allProperties
+    const data = templateData(dictionary);
+
+    dictionary.allTokens
       .filter((token) => {
-        return token.attributes.category === `image`;
+        return token.path[0] === `image`;
       })
       .forEach((token) => {
-        const { name, value } = token;
+        const name = token.path[token.path.length - 1];
+        const value = token.$value;
 
         // Read the file from the token's value and turn it into a
         // [lodash template](https://lodash.com/docs/4.17.15#template)
-        // This is why the original SVG files have `<%= color.brand.main.value %>` in them.
+        // This is why the original SVG files have `<%= color.main %>` in them.
         // That is the lodash template's way of using data in the template.
         // `src` is now a function that will accept a data object that will be used
         // to generate a finished output.
         const src = template(fs.readFileSync(value));
 
-        // Generate the final SVG output by passing in the dictionary
+        // Generate the final SVG output by passing in the token values
         // to resolve the references. `svg` is the finished SVG string
         // that can now be written to a file or passed to other functions
         // to translate it to a PNG or Android Vector Drawable
-        const svg = src(dictionary.properties);
+        const svg = src(data);
 
         // Make sure the directory exists and write the new SVG file
         const outputPath = `${buildPath || ""}${name}-${mode}.svg`;

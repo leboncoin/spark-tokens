@@ -1,0 +1,81 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+  "name": "spark design tokens",
+  "version": "2025.10",
+  "description": "Sanitised from the Figma variables and styles. Pick a theme to resolve the tokens.",
+  "sets": {
+    "palette": {
+      "sources": [
+        {
+          "$ref": "palette.tokens.json"
+        }
+      ]
+    },
+    "foundation": {
+      "sources": [
+        {
+          "$ref": "foundation.tokens.json"
+        }
+      ]
+    },
+    "components": {
+      "sources": [
+        {
+          "$ref": "components.tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "theme": {
+      "description": "Brand and light or dark theme",
+      "contexts": {
+        "part-light": [
+          {
+            "$ref": "themes/part-light.tokens.json"
+          }
+        ],
+        "part-dark": [
+          {
+            "$ref": "themes/part-dark.tokens.json"
+          }
+        ],
+        "pro-light": [
+          {
+            "$ref": "themes/pro-light.tokens.json"
+          }
+        ],
+        "pro-dark": [
+          {
+            "$ref": "themes/pro-dark.tokens.json"
+          }
+        ],
+        "a11y-light": [
+          {
+            "$ref": "themes/a11y-light.tokens.json"
+          }
+        ],
+        "a11y-dark": [
+          {
+            "$ref": "themes/a11y-dark.tokens.json"
+          }
+        ]
+      },
+      "default": "part-light"
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/palette"
+    },
+    {
+      "$ref": "#/sets/foundation"
+    },
+    {
+      "$ref": "#/sets/components"
+    },
+    {
+      "$ref": "#/modifiers/theme"
+    }
+  ]
+}

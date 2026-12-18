@@ -21,7 +21,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v6.2.0
         with:
-          node-version: lts/Hydrogen
+          node-version: 22
           cache: "npm"
       - name: Install svgo
         run: npm -g install svgo@4.0.0

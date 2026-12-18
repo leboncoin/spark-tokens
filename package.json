@@ -4,10 +4,13 @@
   "description": "A tool for synchronizing Spark design tokens between Figma and our three platforms (web, Android, iOS).",
   "brand": "spark",
   "scripts": {
-    "prebuild": "node helpers/actions/assets/utils/generatePaths.js ${npm_package_brand} && node helpers/transforms/designTokensCore.js ${npm_package_brand} && node helpers/transforms/designTokensThemes.js ${npm_package_brand}",
-    "build": "node build.js ${npm_package_brand}",
+    "prebuild": "node helpers/actions/assets/utils/generatePaths.js ${npm_package_brand} && npm run dtcg:figma",
+    "build": "node build.mjs ${npm_package_brand}",
     "postbuild": "npm test",
-    "start": "npm run build && chokidar \"tokens/**/*\" -c \"npm run build\"",
+    "dtcg": "node helpers/dtcg/colorTokens.js ${npm_package_brand}",
+    "dtcg:figma": "node helpers/dtcg/figma/sanitise.js ${npm_package_brand}",
+    "test:dtcg": "node --test helpers/dtcg/figma/*.test.js",
+    "start": "npm run build && chokidar \"tokens/spark/figma/**/*\" \"helpers/dtcg/figma/**/*\" -c \"npm run build\"",
     "svg2avd": "rm -rf build/android/dist/spark/icons && mkdir -p build/android/dist/spark/icons && ./spark-android/scripts/svg2avd/svg2avd.main.kts --input=\"assets/spark/icons\" --output=\"build/android/dist/spark/icons\" --prefix=\"spark_icons_\" --copyright=\"spark-android/scripts/svg2avd/COPYRIGHT.xml\"",
     "test": "node helpers/actions/assets/utils/testSVGIcons.js ${npm_package_brand}"
   },
@@ -20,6 +23,9 @@
     "url": "https://github.com/adevinta/spark-tokens/issues"
   },
   "homepage": "https://github.com/adevinta/spark-tokens#readme",
+  "engines": {
+    "node": ">=22"
+  },
   "devDependencies": {
     "@svgdotjs/svg.js": "^3.2.0",
     "change-case": "^4.1.2",
@@ -28,7 +34,7 @@
     "fs-extra": "^11.1.0",
     "lodash": "^4.17.21",
     "sharp": "^0.31.3",
-    "style-dictionary": "^3.7.2",
+    "style-dictionary": "^5.8.0",
     "svg2vectordrawable": "^2.9.1",
     "svgdom": "^0.1.14",
     "svgo": "^3.0.2",

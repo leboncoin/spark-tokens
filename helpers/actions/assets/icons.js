@@ -13,12 +13,13 @@ module.exports = {
   do: (dictionary, config) => {
     const { iconPath } = config;
 
-    dictionary.allProperties
+    dictionary.allTokens
       .filter((token) => {
-        return token.attributes.category === `asset`;
+        return token.path[0] === `asset`;
       })
       .forEach((token) => {
-        const { name, value } = token;
+        const name = token.path[token.path.length - 1];
+        const value = token.$value;
 
         // Read source
         const svg = fs.readFileSync(value);
