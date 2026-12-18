@@ -19,7 +19,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v6.2.0
         with:
-          node-version: lts/Hydrogen
+          node-version: 22
       - name: Deliver Icons To Spark iOS
         uses: cpina/github-action-push-to-another-repository@v1.7.3
         env:

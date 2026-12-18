@@ -12,10 +12,11 @@ module.exports = function ({ dictionary, options }) {
   return (
     `import SwiftUI
 extension Image {\n` +
-    dictionary.allProperties
+    dictionary.allTokens
       .map((token) => {
-        return `  public static var ${token.name}: Image {
-    return Image.init("${token.name}", bundle: bundle)
+        const name = token.path[token.path.length - 1];
+        return `  public static var ${name}: Image {
+    return Image.init("${name}", bundle: bundle)
   }`;
       })
       .join(`\n`) +

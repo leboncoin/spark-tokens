@@ -1,3 +1,0 @@
-include ':sparktokens'
-include ':demo'
-rootProject.name = "SparkTokensDemo"

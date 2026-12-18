@@ -1,0 +1,52 @@
+name: 📦 Deliver tokens to leboncoin/spark-android
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "tokens/spark/color/**"
+      - "tokens/spark/opacity/**"
+      - "helpers/dtcg/**"
+      - ".github/workflows/deliver-tokens-to-spark-android.yml"
+env:
+  DIST: "build/android/dist/spark/dtcg/spark-core/tokens"
+
+jobs:
+  deliver_tokens_to_spark_android:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v3
+      - name: Setup Node.js
+        uses: actions/setup-node@v6.2.0
+        with:
+          node-version: 22
+      - name: Build DTCG colour tokens
+        run: npm run dtcg
+      # The push below wipes spark-core/tokens in spark-android, which also holds the
+      # foundation.tokens.json that spark-android exports from Kotlin. Keep its current copy.
+      - name: Keep spark-android foundation tokens
+        run: |
+          base="https://raw.githubusercontent.com/leboncoin/spark-android"
+          file="spark-core/tokens/foundation.tokens.json"
+          curl -fsSL "$base/chore-updated-tokens/$file" -o "$DIST/foundation.tokens.json" \
+            || curl -fsSL "$base/main/$file" -o "$DIST/foundation.tokens.json"
+          node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' "$DIST/foundation.tokens.json"
+      - name: Deliver Tokens To Spark Android
+        uses: cpina/github-action-push-to-another-repository@v1.7.3
+        env:
+          SSH_DEPLOY_KEY: ${{ secrets.SSH_DEPLOY_KEY_SPARK_ANDROID }}
+        with:
+          source-directory: ${{ env.DIST }}
+          destination-github-username: "leboncoin"
+          destination-repository-name: "spark-android"
+          user-email: ${{ secrets.API_GITHUB_COMMIT_EMAIL }}
+          commit-message: |
+            feat(tokens): update design tokens
+
+            See ORIGIN_COMMIT from $GITHUB_REF
+          target-branch: chore-updated-tokens
+          create-target-branch-if-needed: true
+          target-directory: "spark-core/tokens"

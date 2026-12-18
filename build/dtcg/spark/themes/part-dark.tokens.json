@@ -1,0 +1,2162 @@
+{
+  "color": {
+    "$type": "color",
+    "accent": {
+      "$value": "{palette.part.plum.200}"
+    },
+    "accentContainer": {
+      "$value": "{palette.part.plum.700}"
+    },
+    "accentVariant": {
+      "$value": "{palette.part.plum.300}"
+    },
+    "onAccent": {
+      "$value": "{palette.part.plum.900}"
+    },
+    "onAccentContainer": {
+      "$value": "{palette.part.plum.50}"
+    },
+    "onAccentVariant": {
+      "$value": "{palette.part.plum.900}"
+    },
+    "ai": {
+      "$value": "{palette.part.blueberry.300}"
+    },
+    "aiContainer": {
+      "$value": "{palette.part.blueberry.700}"
+    },
+    "onAi": {
+      "$value": "{palette.part.blueberry.900}"
+    },
+    "onAiContainer": {
+      "$value": "{palette.part.blueberry.50}"
+    },
+    "background": {
+      "$value": "{palette.part.nightshade.900}"
+    },
+    "backgroundVariant": {
+      "$value": "{palette.part.nightshade.1000}"
+    },
+    "onBackground": {
+      "$value": "{palette.part.nightshade.50}"
+    },
+    "onBackgroundVariant": {
+      "$value": "{palette.part.nightshade.50}"
+    },
+    "onOverlay": {
+      "$value": "{palette.part.nightshade.50}"
+    },
+    "onSurface": {
+      "$value": "{palette.part.nightshade.50}"
+    },
+    "onSurfaceDark": {
+      "$value": "{palette.extra.white}"
+    },
+    "onSurfaceInverse": {
+      "$value": "{palette.part.nightshade.800}"
+    },
+    "outline": {
+      "$value": "{palette.part.nightshade.500}"
+    },
+    "outlineHigh": {
+      "$value": "{palette.part.nightshade.100}"
+    },
+    "overlay": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2275,
+          0.2784,
+          0.3412
+        ],
+        "alpha": 0.72,
+        "hex": "#3a4757"
+      },
+      "$extensions": {
+        "com.leboncoin.spark": {
+          "color": "{palette.part.nightshade.700}",
+          "opacity": "{opacity.dim1}"
+        }
+      }
+    },
+    "surface": {
+      "$value": "{palette.part.nightshade.900}"
+    },
+    "surfaceDark": {
+      "$value": "{palette.part.nightshade.800}"
+    },
+    "surfaceInverse": {
+      "$value": "{palette.part.nightshade.50}"
+    },
+    "business": {
+      "$value": "{palette.part.blueberry.200}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "businessContainer": {
+      "$value": "{palette.part.blueberry.800}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "onBusiness": {
+      "$value": "{palette.part.blueberry.900}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "onBusinessContainer": {
+      "$value": "{palette.part.blueberry.50}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "dim": {
+      "accent": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8118,
+              0.6392,
+              0.9608
+            ],
+            "alpha": 0.72,
+            "hex": "#cfa3f5"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.accent}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8118,
+              0.6392,
+              0.9608
+            ],
+            "alpha": 0.56,
+            "hex": "#cfa3f5"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.accent}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8118,
+              0.6392,
+              0.9608
+            ],
+            "alpha": 0.4,
+            "hex": "#cfa3f5"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.accent}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8118,
+              0.6392,
+              0.9608
+            ],
+            "alpha": 0.16,
+            "hex": "#cfa3f5"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.accent}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8118,
+              0.6392,
+              0.9608
+            ],
+            "alpha": 0.08,
+            "hex": "#cfa3f5"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.accent}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "ai": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.72,
+            "hex": "#9fcef7"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.ai}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.56,
+            "hex": "#9fcef7"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.ai}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.4,
+            "hex": "#9fcef7"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.ai}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.16,
+            "hex": "#9fcef7"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.ai}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.08,
+            "hex": "#9fcef7"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.ai}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "alert": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.8,
+              0.4
+            ],
+            "alpha": 0.72,
+            "hex": "#ffcc66"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.alert}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.8,
+              0.4
+            ],
+            "alpha": 0.56,
+            "hex": "#ffcc66"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.alert}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.8,
+              0.4
+            ],
+            "alpha": 0.4,
+            "hex": "#ffcc66"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.alert}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.8,
+              0.4
+            ],
+            "alpha": 0.16,
+            "hex": "#ffcc66"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.alert}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.8,
+              0.4
+            ],
+            "alpha": 0.08,
+            "hex": "#ffcc66"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.alert}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "business": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.72,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Text",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.business}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.56,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Icon",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.business}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.4,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Disabled",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.business}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.16,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Low elements",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.business}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.08,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Press and ripple",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.business}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "error": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9098,
+              0.5255,
+              0.4902
+            ],
+            "alpha": 0.72,
+            "hex": "#e8867d"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.error}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9098,
+              0.5255,
+              0.4902
+            ],
+            "alpha": 0.56,
+            "hex": "#e8867d"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.error}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9098,
+              0.5255,
+              0.4902
+            ],
+            "alpha": 0.4,
+            "hex": "#e8867d"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.error}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9098,
+              0.5255,
+              0.4902
+            ],
+            "alpha": 0.16,
+            "hex": "#e8867d"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.error}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9098,
+              0.5255,
+              0.4902
+            ],
+            "alpha": 0.08,
+            "hex": "#e8867d"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.error}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "focus": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4118,
+              0.698,
+              0.9529
+            ],
+            "alpha": 0.72,
+            "hex": "#69b2f3"
+          },
+          "$description": "Text",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.focusLegacy}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4118,
+              0.698,
+              0.9529
+            ],
+            "alpha": 0.56,
+            "hex": "#69b2f3"
+          },
+          "$description": "Icon",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.focusLegacy}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4118,
+              0.698,
+              0.9529
+            ],
+            "alpha": 0.4,
+            "hex": "#69b2f3"
+          },
+          "$description": "Disabled",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.focusLegacy}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4118,
+              0.698,
+              0.9529
+            ],
+            "alpha": 0.16,
+            "hex": "#69b2f3"
+          },
+          "$description": "Low elements",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.focusLegacy}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4118,
+              0.698,
+              0.9529
+            ],
+            "alpha": 0.08,
+            "hex": "#69b2f3"
+          },
+          "$description": "Press and ripple",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.focusLegacy}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "info": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.72,
+            "hex": "#9fcef7"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.info}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.56,
+            "hex": "#9fcef7"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.info}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.4,
+            "hex": "#9fcef7"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.info}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.16,
+            "hex": "#9fcef7"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.info}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6235,
+              0.8078,
+              0.9686
+            ],
+            "alpha": 0.08,
+            "hex": "#9fcef7"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.info}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "main": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.72,
+            "hex": "#f07b42"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.main}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.56,
+            "hex": "#f07b42"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.main}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.4,
+            "hex": "#f07b42"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.main}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.16,
+            "hex": "#f07b42"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.main}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.08,
+            "hex": "#f07b42"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.main}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "neutral": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.72,
+            "hex": "#d0d7df"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.neutral}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.56,
+            "hex": "#d0d7df"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.neutral}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.4,
+            "hex": "#d0d7df"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.neutral}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.16,
+            "hex": "#d0d7df"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.neutral}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.08,
+            "hex": "#d0d7df"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.neutral}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "new": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.72,
+            "hex": "#f07b42"
+          },
+          "$description": "Text",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.new}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.56,
+            "hex": "#f07b42"
+          },
+          "$description": "Icon",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.new}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.4,
+            "hex": "#f07b42"
+          },
+          "$description": "Disabled",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.new}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.16,
+            "hex": "#f07b42"
+          },
+          "$description": "Low elements",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.new}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9412,
+              0.4824,
+              0.2588
+            ],
+            "alpha": 0.08,
+            "hex": "#f07b42"
+          },
+          "$description": "Press and ripple",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.new}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "onBackground": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.72,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onBackground}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.56,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onBackground}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.4,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onBackground}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.16,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onBackground}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.08,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onBackground}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "onSurface": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.72,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onSurface}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.56,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onSurface}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.4,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onSurface}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.16,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onSurface}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.08,
+            "hex": "#f6f8f9"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.onSurface}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "outline": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4235,
+              0.5059,
+              0.6157
+            ],
+            "alpha": 0.72,
+            "hex": "#6c819d"
+          },
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.outline}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4235,
+              0.5059,
+              0.6157
+            ],
+            "alpha": 0.56,
+            "hex": "#6c819d"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.outline}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4235,
+              0.5059,
+              0.6157
+            ],
+            "alpha": 0.4,
+            "hex": "#6c819d"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.outline}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4235,
+              0.5059,
+              0.6157
+            ],
+            "alpha": 0.16,
+            "hex": "#6c819d"
+          },
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.outline}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4235,
+              0.5059,
+              0.6157
+            ],
+            "alpha": 0.08,
+            "hex": "#6c819d"
+          },
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.outline}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "service": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.72,
+            "hex": "#d0d7df"
+          },
+          "$description": "Text",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.service}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.56,
+            "hex": "#d0d7df"
+          },
+          "$description": "Icon",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.service}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.4,
+            "hex": "#d0d7df"
+          },
+          "$description": "Disabled",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.service}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.16,
+            "hex": "#d0d7df"
+          },
+          "$description": "Low elements",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.service}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8157,
+              0.8431,
+              0.8745
+            ],
+            "alpha": 0.08,
+            "hex": "#d0d7df"
+          },
+          "$description": "Press and ripple",
+          "$deprecated": "Hidden from Figma pickers",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.service}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "success": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5569,
+              0.8039,
+              0.6824
+            ],
+            "alpha": 0.72,
+            "hex": "#8ecdae"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.success}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5569,
+              0.8039,
+              0.6824
+            ],
+            "alpha": 0.56,
+            "hex": "#8ecdae"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.success}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5569,
+              0.8039,
+              0.6824
+            ],
+            "alpha": 0.4,
+            "hex": "#8ecdae"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.success}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5569,
+              0.8039,
+              0.6824
+            ],
+            "alpha": 0.16,
+            "hex": "#8ecdae"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.success}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5569,
+              0.8039,
+              0.6824
+            ],
+            "alpha": 0.08,
+            "hex": "#8ecdae"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.success}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "support": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.72,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Text",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.support}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.56,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Icon",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.support}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.4,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Disabled",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.support}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.16,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Low elements",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.support}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7608,
+              0.8784,
+              0.9804
+            ],
+            "alpha": 0.08,
+            "hex": "#c2e0fa"
+          },
+          "$description": "Press and ripple",
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.support}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "surface": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1255,
+              0.1529,
+              0.1882
+            ],
+            "alpha": 0.72,
+            "hex": "#202730"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surface}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1255,
+              0.1529,
+              0.1882
+            ],
+            "alpha": 0.56,
+            "hex": "#202730"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surface}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1255,
+              0.1529,
+              0.1882
+            ],
+            "alpha": 0.4,
+            "hex": "#202730"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surface}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1255,
+              0.1529,
+              0.1882
+            ],
+            "alpha": 0.16,
+            "hex": "#202730"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surface}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1255,
+              0.1529,
+              0.1882
+            ],
+            "alpha": 0.08,
+            "hex": "#202730"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surface}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      },
+      "surfaceInverse": {
+        "1": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.72,
+            "hex": "#f6f8f9"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surfaceInverse}",
+              "opacity": "{opacity.dim1}"
+            }
+          }
+        },
+        "2": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.56,
+            "hex": "#f6f8f9"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surfaceInverse}",
+              "opacity": "{opacity.dim2}"
+            }
+          }
+        },
+        "3": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.4,
+            "hex": "#f6f8f9"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surfaceInverse}",
+              "opacity": "{opacity.dim3}"
+            }
+          }
+        },
+        "4": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.16,
+            "hex": "#f6f8f9"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surfaceInverse}",
+              "opacity": "{opacity.dim4}"
+            }
+          }
+        },
+        "5": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9647,
+              0.9725,
+              0.9765
+            ],
+            "alpha": 0.08,
+            "hex": "#f6f8f9"
+          },
+          "$extensions": {
+            "com.leboncoin.spark": {
+              "color": "{color.surfaceInverse}",
+              "opacity": "{opacity.dim5}"
+            }
+          }
+        }
+      }
+    },
+    "shadow": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 0.5,
+        "hex": "#000000"
+      },
+      "$extensions": {
+        "com.leboncoin.spark": {
+          "color": "{palette.extra.black}",
+          "opacity": 0.5
+        }
+      }
+    },
+    "focus": {
+      "ring1": {
+        "$value": "{color.surface}"
+      },
+      "ring2": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8196,
+            0.8196,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#d1d1ff"
+        }
+      }
+    },
+    "alert": {
+      "$value": "{palette.part.banana.300}"
+    },
+    "alertContainer": {
+      "$value": "{palette.part.banana.800}"
+    },
+    "error": {
+      "$value": "{palette.part.cherry.300}"
+    },
+    "errorContainer": {
+      "$value": "{palette.part.cherry.700}"
+    },
+    "info": {
+      "$value": "{palette.part.blueberry.300}"
+    },
+    "infoContainer": {
+      "$value": "{palette.part.blueberry.700}"
+    },
+    "neutral": {
+      "$value": "{palette.part.nightshade.300}"
+    },
+    "neutralContainer": {
+      "$value": "{palette.part.nightshade.700}"
+    },
+    "onAlert": {
+      "$value": "{palette.part.banana.900}"
+    },
+    "onAlertContainer": {
+      "$value": "{palette.part.banana.50}"
+    },
+    "onError": {
+      "$value": "{palette.part.cherry.900}"
+    },
+    "onErrorContainer": {
+      "$value": "{palette.part.cherry.50}"
+    },
+    "onInfo": {
+      "$value": "{palette.part.blueberry.900}"
+    },
+    "onInfoContainer": {
+      "$value": "{palette.part.blueberry.50}"
+    },
+    "onNeutral": {
+      "$value": "{palette.part.nightshade.900}"
+    },
+    "onNeutralContainer": {
+      "$value": "{palette.part.nightshade.50}"
+    },
+    "onSuccess": {
+      "$value": "{palette.part.avocado.900}"
+    },
+    "onSuccessContainer": {
+      "$value": "{palette.part.avocado.50}"
+    },
+    "success": {
+      "$value": "{palette.part.avocado.300}"
+    },
+    "successContainer": {
+      "$value": "{palette.part.avocado.700}"
+    },
+    "focusLegacy": {
+      "$value": "{palette.part.blueberry.400}",
+      "$description": "Rebranding",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "focusContainer": {
+      "$value": "{palette.part.nightshade.700}",
+      "$description": "Rebranding",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "onFocus": {
+      "$value": "{palette.extra.black}",
+      "$description": "Rebranding",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "onFocusContainer": {
+      "$value": "{palette.extra.white}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "main": {
+      "$value": "{palette.part.clementine.400}",
+      "$description": "Use Main colors to emphasize the most relevant components and essential elements on the UI, like primary actions or brand panels."
+    },
+    "mainContainer": {
+      "$value": "{palette.part.clementine.700}"
+    },
+    "mainVariant": {
+      "$value": "{palette.part.clementine.300}"
+    },
+    "onMain": {
+      "$value": "{palette.part.clementine.900}"
+    },
+    "onMainContainer": {
+      "$value": "{palette.part.clementine.50}"
+    },
+    "onMainVariant": {
+      "$value": "{palette.part.clementine.900}"
+    },
+    "new": {
+      "$value": "{palette.part.clementine.400}",
+      "$description": "Use Main colors to emphasize the most relevant components and essential elements on the UI, like primary actions or brand panels.",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "newContainer": {
+      "$value": "{palette.part.clementine.700}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "onNew": {
+      "$value": "{palette.part.clementine.900}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "onNewContainer": {
+      "$value": "{palette.part.clementine.50}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "onService": {
+      "$value": "{palette.part.nightshade.900}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "onServiceContainer": {
+      "$value": "{palette.part.nightshade.50}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "service": {
+      "$value": "{palette.part.nightshade.300}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "serviceContainer": {
+      "$value": "{palette.part.nightshade.700}",
+      "$deprecated": "Marked not to use in Figma"
+    },
+    "hover": {
+      "accentContainer": {
+        "$value": "{palette.part.plum.800}"
+      },
+      "accent": {
+        "$value": "{palette.part.plum.300}"
+      },
+      "accentVariant": {
+        "$value": "{palette.part.plum.400}"
+      },
+      "aiContainer": {
+        "$value": "{palette.part.blueberry.800}"
+      },
+      "ai": {
+        "$value": "{palette.part.blueberry.400}"
+      },
+      "alertContainer": {
+        "$value": "{palette.part.banana.900}"
+      },
+      "alert": {
+        "$value": "{palette.part.banana.400}"
+      },
+      "basicContainer": {
+        "$value": "{palette.part.blueberry.900}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "basic": {
+        "$value": "{palette.part.blueberry.300}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "businessContainer": {
+        "$value": "{palette.part.blueberry.900}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "business": {
+        "$value": "{palette.part.blueberry.300}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "errorContainer": {
+        "$value": "{palette.part.cherry.800}"
+      },
+      "error": {
+        "$value": "{palette.part.cherry.400}"
+      },
+      "focusContainer": {
+        "$value": "{palette.part.nightshade.800}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "focus": {
+        "$value": "{palette.part.blueberry.500}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "infoContainer": {
+        "$value": "{palette.part.blueberry.800}"
+      },
+      "info": {
+        "$value": "{palette.part.blueberry.400}"
+      },
+      "mainContainer": {
+        "$value": "{palette.part.clementine.800}"
+      },
+      "main": {
+        "$value": "{palette.part.clementine.500}"
+      },
+      "mainVariant": {
+        "$value": "{palette.part.clementine.400}"
+      },
+      "neutralContainer": {
+        "$value": "{palette.part.nightshade.800}"
+      },
+      "neutral": {
+        "$value": "{palette.part.nightshade.400}"
+      },
+      "newContainer": {
+        "$value": "{palette.part.clementine.800}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "new": {
+        "$value": "{palette.part.clementine.500}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "serviceContainer": {
+        "$value": "{palette.part.nightshade.800}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "service": {
+        "$value": "{palette.part.nightshade.400}",
+        "$deprecated": "Marked not to use in Figma"
+      },
+      "successContainer": {
+        "$value": "{palette.part.avocado.800}"
+      },
+      "success": {
+        "$value": "{palette.part.avocado.400}"
+      },
+      "supportContainer": {
+        "$value": "{palette.part.blueberry.900}"
+      },
+      "support": {
+        "$value": "{palette.part.blueberry.300}"
+      },
+      "supportVariant": {
+        "$value": "{palette.part.blueberry.200}"
+      },
+      "surfaceDark": {
+        "$value": "{palette.part.nightshade.700}"
+      },
+      "surface": {
+        "$value": "{palette.part.nightshade.800}"
+      },
+      "surfaceInverse": {
+        "$value": "{palette.part.nightshade.100}"
+      }
+    },
+    "onSupport": {
+      "$value": "{palette.part.blueberry.900}"
+    },
+    "onSupportContainer": {
+      "$value": "{palette.part.blueberry.50}"
+    },
+    "onSupportVariant": {
+      "$value": "{palette.part.blueberry.900}"
+    },
+    "support": {
+      "$value": "{palette.part.blueberry.200}"
+    },
+    "supportContainer": {
+      "$value": "{palette.part.blueberry.800}"
+    },
+    "supportVariant": {
+      "$value": "{palette.part.blueberry.100}"
+    }
+  }
+}

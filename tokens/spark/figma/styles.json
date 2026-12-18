@@ -1,0 +1,1722 @@
+{
+  "paint": [
+    {
+      "id": "S:2106f8f589524511ae577f0d4137980fd4ec0d5d,",
+      "key": "2106f8f589524511ae577f0d4137980fd4ec0d5d",
+      "name": "ui/color/primary",
+      "type": "PAINT",
+      "description": "",
+      "remote": false,
+      "boundVariables": {},
+      "paints": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.40234375,
+            "g": 0.3125,
+            "b": 0.640625
+          },
+          "boundVariables": {}
+        }
+      ]
+    }
+  ],
+  "text": [
+    {
+      "id": "S:6a82026848bf286f3b5e5d5574e242643c12b31b,",
+      "key": "6a82026848bf286f3b5e5d5574e242643c12b31b",
+      "name": "Action/Body 1 Link",
+      "type": "TEXT",
+      "description": "Content base text Links",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:577a7951d82e71f05161df736b538fc044c59809,",
+      "key": "577a7951d82e71f05161df736b538fc044c59809",
+      "name": "Action/Body 1 Link Highlight",
+      "type": "TEXT",
+      "description": "Content base text links highlighted",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:92442ead1ac1d117d67a1321538d20dbeb753217,",
+      "key": "92442ead1ac1d117d67a1321538d20dbeb753217",
+      "name": "Action/Body 2 Link",
+      "type": "TEXT",
+      "description": "Content base text low hierarchy links",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:8d1dfe034f22835c609066405ada9344482ebb33,",
+      "key": "8d1dfe034f22835c609066405ada9344482ebb33",
+      "name": "Action/Body 2 Link Highlight",
+      "type": "TEXT",
+      "description": "Content base text low hierarchy highlight",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:2f7af491828dc8111f9b99179452c2543cc69bfd,",
+      "key": "2f7af491828dc8111f9b99179452c2543cc69bfd",
+      "name": "Action/Callout",
+      "type": "TEXT",
+      "description": "Call to actions",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:af8d0e38b04de5f760d480bf5af98d831f870416,",
+      "key": "af8d0e38b04de5f760d480bf5af98d831f870416",
+      "name": "Action/Caption Link Highlight",
+      "type": "TEXT",
+      "description": "Support or error texts with a link highlighted",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:8c54c6649e516be8472f7985e485503b5de0ecc3,",
+      "key": "8c54c6649e516be8472f7985e485503b5de0ecc3",
+      "name": "Action/Caption link",
+      "type": "TEXT",
+      "description": "Support or error texts with a link",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:78f9da65ab10525c4a8a444b3d866cd8e0273de6,",
+      "key": "78f9da65ab10525c4a8a444b3d866cd8e0273de6",
+      "name": "Content/Body 1",
+      "type": "TEXT",
+      "description": "Content base text",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:a011adbcf332c2fbc66de1864a8c36ab0e5b01cf,",
+      "key": "a011adbcf332c2fbc66de1864a8c36ab0e5b01cf",
+      "name": "Content/Body 1 Highlight",
+      "type": "TEXT",
+      "description": "Content base text highlighted",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:add1cf6216ba1aa57ed577cf17274cdd06cd04c2,",
+      "key": "add1cf6216ba1aa57ed577cf17274cdd06cd04c2",
+      "name": "Content/Body 2",
+      "type": "TEXT",
+      "description": "Content base text low hierarchy",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:de0ea0f2fe80982f5b0d7bb586e1056d8391c4ef,",
+      "key": "de0ea0f2fe80982f5b0d7bb586e1056d8391c4ef",
+      "name": "Content/Body 2 Highlight",
+      "type": "TEXT",
+      "description": "Content base text low hierarchy highlighted",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:d9705f8239c888ada320cb05aacf6e85510e08c5,",
+      "key": "d9705f8239c888ada320cb05aacf6e85510e08c5",
+      "name": "Content/Caption",
+      "type": "TEXT",
+      "description": "Suport text or error texts",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:0c161ce4bfef7698a01ed0dfef5be6b7eea89836,",
+      "key": "0c161ce4bfef7698a01ed0dfef5be6b7eea89836",
+      "name": "Content/Caption Highlight",
+      "type": "TEXT",
+      "description": "Support texts or error texts highlighted",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:4dc4f2803fbdb3d1b1e6785ef67ef1c152ded3eb,",
+      "key": "4dc4f2803fbdb3d1b1e6785ef67ef1c152ded3eb",
+      "name": "Content/Small",
+      "type": "TEXT",
+      "description": "Legal text, App bar labels",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 10,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 14
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:3a2ce03362b35c28273686e7cff1d004474c5fa7,",
+      "key": "3a2ce03362b35c28273686e7cff1d004474c5fa7",
+      "name": "Content/Small Highlight",
+      "type": "TEXT",
+      "description": "Legal texts, App bar labels highllighted",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 10,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 14
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:b6f79b3d9bb2ebf62d57a51dfed52c18c6590950,",
+      "key": "b6f79b3d9bb2ebf62d57a51dfed52c18c6590950",
+      "name": "Title/Display 1",
+      "type": "TEXT",
+      "description": "Reserved for short/important large text",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 40,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 56
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:fc9966dfe36bc81a927d48390272f72f62bb1f89,",
+      "key": "fc9966dfe36bc81a927d48390272f72f62bb1f89",
+      "name": "Title/Display 2",
+      "type": "TEXT",
+      "description": "Reserved for short/important medium text",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 32,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 44
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:b3b664126288d1dece6754d5699ae9c46f539cef,",
+      "key": "b3b664126288d1dece6754d5699ae9c46f539cef",
+      "name": "Title/Display 3",
+      "type": "TEXT",
+      "description": "Reserved for short/important small text",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 24,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:6a740368d2382e55cc8fcdd26a0355dfda67324d,",
+      "key": "6a740368d2382e55cc8fcdd26a0355dfda67324d",
+      "name": "Title/Expanded ⚠️ Deprecated/Display 1 Expanded",
+      "type": "TEXT",
+      "description": "Reserved for short/important large text \n⚠️ Only for Layout Expanded",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 48,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 64
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:ee34e1f7e52be294dbd4ad5079d00193f814b7a7,",
+      "key": "ee34e1f7e52be294dbd4ad5079d00193f814b7a7",
+      "name": "Title/Expanded ⚠️ Deprecated/Display 2 Expanded",
+      "type": "TEXT",
+      "description": "Reserved for short/important medium text \n⚠️ Only for Layout Expanded",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 40,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 56
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:6acaa11b5dd4f701c4123db1e3127558f334d4a6,",
+      "key": "6acaa11b5dd4f701c4123db1e3127558f334d4a6",
+      "name": "Title/Expanded ⚠️ Deprecated/Display 3 Expanded",
+      "type": "TEXT",
+      "description": "Reserved for short/important small text \n⚠️ Only for Layout Expanded",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 32,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 44
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:10b03750ca938eca7be8d219e80d43805fd21046,",
+      "key": "10b03750ca938eca7be8d219e80d43805fd21046",
+      "name": "Title/Expanded ⚠️ Deprecated/Headline 1 Expanded",
+      "type": "TEXT",
+      "description": "High-emphasis large text \n⚠️ Only for Layout Expanded",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 24,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:438b15bc2bb6a068580791106778ef760b3ca93c,",
+      "key": "438b15bc2bb6a068580791106778ef760b3ca93c",
+      "name": "Title/Expanded ⚠️ Deprecated/Headline 2 Expanded",
+      "type": "TEXT",
+      "description": "High-emphasis medium text\n⚠️ Only for Layout Expanded",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:67063d1a0a6efab91add172f8882e4478d4f160a,",
+      "key": "67063d1a0a6efab91add172f8882e4478d4f160a",
+      "name": "Title/Expanded ⚠️ Deprecated/Subhead Expanded",
+      "type": "TEXT",
+      "description": "High-emphasis small text \n⚠️ Only for Layout Expanded",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:20ae074c046a01a71521181db5ea736f88ab2d10,",
+      "key": "20ae074c046a01a71521181db5ea736f88ab2d10",
+      "name": "Title/Headline 1",
+      "type": "TEXT",
+      "description": "High-emphasis large text",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "YTLC": 500,
+          "wdth": 100,
+          "wght": 700
+        }
+      },
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:bf8b26170f34140513c2512776ab1ee61cfa0835,",
+      "key": "bf8b26170f34140513c2512776ab1ee61cfa0835",
+      "name": "Title/Headline 2",
+      "type": "TEXT",
+      "description": "High-emphasis medium text",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700,
+          "wdth": 100,
+          "YTLC": 500
+        }
+      },
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    },
+    {
+      "id": "S:2ccd336dfc9107352297431be3c7268c73f31305,",
+      "key": "2ccd336dfc9107352297431be3c7268c73f31305",
+      "name": "Title/Subhead",
+      "type": "TEXT",
+      "description": "High-emphasis small text",
+      "remote": false,
+      "boundVariables": {},
+      "fontName": {
+        "family": "Nunito Sans",
+        "style": "Bold",
+        "variationSettings": {
+          "YTLC": 500,
+          "opsz": 12,
+          "wdth": 100,
+          "wght": 700
+        }
+      },
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "listSpacing": 0,
+      "hangingPunctuation": false,
+      "hangingList": false,
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "leadingTrim": "NONE"
+    }
+  ],
+  "effect": [
+    {
+      "id": "S:6ac3957ede7d2d02c81c3fdb20627975e0436ec2,",
+      "key": "6ac3957ede7d2d02c81c3fdb20627975e0436ec2",
+      "name": "Focus-style",
+      "type": "EFFECT",
+      "description": "",
+      "remote": false,
+      "boundVariables": {
+        "effects": [
+          {
+            "alias": {
+              "id": "VariableID:18385:40819",
+              "collection": "🎨 Colors",
+              "name": "Extra/Focus/#1 - Surface"
+            }
+          },
+          {
+            "alias": {
+              "id": "VariableID:18385:40820",
+              "collection": "🎨 Colors",
+              "name": "Extra/Focus/#2 - Blue"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 0,
+          "boundVariables": {
+            "color": {
+              "alias": {
+                "id": "VariableID:18385:40820",
+                "collection": "🎨 Colors",
+                "name": "Extra/Focus/#2 - Blue"
+              }
+            }
+          },
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 1,
+            "a": 1
+          },
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "spread": 4,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 0,
+          "boundVariables": {
+            "color": {
+              "alias": {
+                "id": "VariableID:18385:40819",
+                "collection": "🎨 Colors",
+                "name": "Extra/Focus/#1 - Surface"
+              }
+            }
+          },
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "spread": 2,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:58606b304cee217b89aa499e69cee495533cd848,",
+      "key": "58606b304cee217b89aa499e69cee495533cd848",
+      "name": "drop-shadow",
+      "type": "EFFECT",
+      "description": "0 4px 8px 0 rgba(108 129 157 / 0.50)",
+      "remote": false,
+      "boundVariables": {
+        "effects": [
+          {
+            "alias": {
+              "id": "VariableID:18140:40909",
+              "collection": "🎨 Colors",
+              "name": "Extra/Elevation/Shadow"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 8,
+          "boundVariables": {
+            "color": {
+              "alias": {
+                "id": "VariableID:18140:40909",
+                "collection": "🎨 Colors",
+                "name": "Extra/Elevation/Shadow"
+              }
+            }
+          },
+          "color": {
+            "r": 0.42352941632270813,
+            "g": 0.5058823823928833,
+            "b": 0.615686297416687,
+            "a": 0.5
+          },
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:7596c7099f4949101a9e3f1b0d4169070be04301,",
+      "key": "7596c7099f4949101a9e3f1b0d4169070be04301",
+      "name": "drop-shadow-2xl",
+      "type": "EFFECT",
+      "description": "(0 25px 25px rgb(0 0 0 / 0.15)",
+      "remote": false,
+      "boundVariables": {
+        "effects": [
+          {
+            "alias": {
+              "id": "VariableID:18140:40909",
+              "collection": "🎨 Colors",
+              "name": "Extra/Elevation/Shadow"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 25,
+          "boundVariables": {
+            "color": {
+              "alias": {
+                "id": "VariableID:18140:40909",
+                "collection": "🎨 Colors",
+                "name": "Extra/Elevation/Shadow"
+              }
+            }
+          },
+          "color": {
+            "r": 0.42352941632270813,
+            "g": 0.5058823823928833,
+            "b": 0.615686297416687,
+            "a": 0.5
+          },
+          "offset": {
+            "x": 0,
+            "y": 25
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:b71a3a4e4afbc4cba8c7fbef0f0a5c5c42eb34cd,",
+      "key": "b71a3a4e4afbc4cba8c7fbef0f0a5c5c42eb34cd",
+      "name": "drop-shadow-lg",
+      "type": "EFFECT",
+      "description": "0 8px 16px 0 rgba(108 129 157 / 0.50)",
+      "remote": false,
+      "boundVariables": {
+        "effects": [
+          {
+            "alias": {
+              "id": "VariableID:18140:40909",
+              "collection": "🎨 Colors",
+              "name": "Extra/Elevation/Shadow"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 16,
+          "boundVariables": {
+            "color": {
+              "alias": {
+                "id": "VariableID:18140:40909",
+                "collection": "🎨 Colors",
+                "name": "Extra/Elevation/Shadow"
+              }
+            }
+          },
+          "color": {
+            "r": 0.42352941632270813,
+            "g": 0.5058823823928833,
+            "b": 0.615686297416687,
+            "a": 0.5
+          },
+          "offset": {
+            "x": 0,
+            "y": 8
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:a358c023acfbbfdc4bd4b11db4ab64456d67acd1,",
+      "key": "a358c023acfbbfdc4bd4b11db4ab64456d67acd1",
+      "name": "drop-shadow-md",
+      "type": "EFFECT",
+      "description": "0 6px 12px 0 rgba(108 129 157 /0.50)",
+      "remote": false,
+      "boundVariables": {
+        "effects": [
+          {
+            "alias": {
+              "id": "VariableID:18140:40909",
+              "collection": "🎨 Colors",
+              "name": "Extra/Elevation/Shadow"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 12,
+          "boundVariables": {
+            "color": {
+              "alias": {
+                "id": "VariableID:18140:40909",
+                "collection": "🎨 Colors",
+                "name": "Extra/Elevation/Shadow"
+              }
+            }
+          },
+          "color": {
+            "r": 0.42352941632270813,
+            "g": 0.5058823823928833,
+            "b": 0.615686297416687,
+            "a": 0.5
+          },
+          "offset": {
+            "x": 0,
+            "y": 6
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:f0dda7ef4a3b23a3e7e1f5f2aa77e85bd349f403,",
+      "key": "f0dda7ef4a3b23a3e7e1f5f2aa77e85bd349f403",
+      "name": "drop-shadow-sm",
+      "type": "EFFECT",
+      "description": "0 1px 2px 0 rgba(108 129 157 / 0.50)",
+      "remote": false,
+      "boundVariables": {
+        "effects": [
+          {
+            "alias": {
+              "id": "VariableID:18140:40909",
+              "collection": "🎨 Colors",
+              "name": "Extra/Elevation/Shadow"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 2,
+          "boundVariables": {
+            "color": {
+              "alias": {
+                "id": "VariableID:18140:40909",
+                "collection": "🎨 Colors",
+                "name": "Extra/Elevation/Shadow"
+              }
+            }
+          },
+          "color": {
+            "r": 0.42352941632270813,
+            "g": 0.5058823823928833,
+            "b": 0.615686297416687,
+            "a": 0.5
+          },
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:c8630917c48bcdbdce03dbeaec02c88c630dde79,",
+      "key": "c8630917c48bcdbdce03dbeaec02c88c630dde79",
+      "name": "drop-shadow-xl",
+      "type": "EFFECT",
+      "description": "0 12px 24px 0 rgba(108 129 157 / 0.50)",
+      "remote": false,
+      "boundVariables": {
+        "effects": [
+          {
+            "alias": {
+              "id": "VariableID:18140:40909",
+              "collection": "🎨 Colors",
+              "name": "Extra/Elevation/Shadow"
+            }
+          }
+        ]
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 24,
+          "boundVariables": {
+            "color": {
+              "alias": {
+                "id": "VariableID:18140:40909",
+                "collection": "🎨 Colors",
+                "name": "Extra/Elevation/Shadow"
+              }
+            }
+          },
+          "color": {
+            "r": 0.42352941632270813,
+            "g": 0.5058823823928833,
+            "b": 0.615686297416687,
+            "a": 0.5
+          },
+          "offset": {
+            "x": 0,
+            "y": 12
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ]
+    },
+    {
+      "id": "S:018d1f2a2849f47addeb6042b0d09bca6d7f68ef,",
+      "key": "018d1f2a2849f47addeb6042b0d09bca6d7f68ef",
+      "name": "iOS/Liquid Glass",
+      "type": "EFFECT",
+      "description": "",
+      "remote": false,
+      "boundVariables": {},
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 20,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.10000000149011612
+          },
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        },
+        {
+          "type": "GLASS",
+          "visible": true,
+          "radius": 6,
+          "boundVariables": {},
+          "refraction": 0.6499999761581421,
+          "depth": 25,
+          "lightAngle": -45,
+          "lightIntensity": 0.800000011920929,
+          "dispersion": 0.5,
+          "splay": 0
+        }
+      ]
+    }
+  ],
+  "grid": [
+    {
+      "id": "S:9848d638c7f93159f9f07f763914c476e31e45d9,",
+      "key": "9848d638c7f93159f9f07f763914c476e31e45d9",
+      "name": "Android/Mobile Landscape",
+      "type": "GRID",
+      "description": "",
+      "remote": false,
+      "boundVariables": {},
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 16,
+          "alignment": "CENTER",
+          "count": 6,
+          "sectionSize": 72,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:fd197234f46f3bd69542389b64823c4575e6d5dd,",
+      "key": "fd197234f46f3bd69542389b64823c4575e6d5dd",
+      "name": "Android/Mobile Portrait",
+      "type": "GRID",
+      "description": "grid-cols-4 (70px)",
+      "remote": false,
+      "boundVariables": {
+        "layoutGrids": [
+          {
+            "alias": {
+              "id": "VariableID:17759:42428",
+              "collection": "📐 Spacing",
+              "name": "lg"
+            }
+          }
+        ]
+      },
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 16,
+          "alignment": "CENTER",
+          "count": 4,
+          "sectionSize": 70,
+          "boundVariables": {
+            "gutterSize": {
+              "alias": {
+                "id": "VariableID:17759:42428",
+                "collection": "📐 Spacing",
+                "name": "lg"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "S:923a54e416f68793192525d15f4d7fe08fc29e9c,",
+      "key": "923a54e416f68793192525d15f4d7fe08fc29e9c",
+      "name": "Android/Tablet Portrait",
+      "type": "GRID",
+      "description": "grid-cols-8 (66px)",
+      "remote": false,
+      "boundVariables": {},
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 16,
+          "alignment": "CENTER",
+          "count": 8,
+          "sectionSize": 72,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:f26ff011ec103928e32b1216669a1af412af39ef,",
+      "key": "f26ff011ec103928e32b1216669a1af412af39ef",
+      "name": "Web/Desktop",
+      "type": "GRID",
+      "description": "grid-cols-12 (Desktop)",
+      "remote": false,
+      "boundVariables": {
+        "layoutGrids": [
+          {
+            "alias": {
+              "id": "VariableID:17759:42431",
+              "collection": "📐 Spacing",
+              "name": "xl"
+            }
+          }
+        ]
+      },
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 24,
+          "alignment": "CENTER",
+          "count": 12,
+          "sectionSize": 63,
+          "boundVariables": {
+            "gutterSize": {
+              "alias": {
+                "id": "VariableID:17759:42431",
+                "collection": "📐 Spacing",
+                "name": "xl"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "S:b05a4ffa582d97c0fce1328f1bf043cd592e81f6,",
+      "key": "b05a4ffa582d97c0fce1328f1bf043cd592e81f6",
+      "name": "Web/Mobile Landscape",
+      "type": "GRID",
+      "description": "",
+      "remote": false,
+      "boundVariables": {},
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 16,
+          "alignment": "CENTER",
+          "count": 6,
+          "sectionSize": 72,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:01d0dd27702c7148925825a29137ad62a8e3927d,",
+      "key": "01d0dd27702c7148925825a29137ad62a8e3927d",
+      "name": "Web/Mobile Portrait",
+      "type": "GRID",
+      "description": "grid-cols-4 (Mobile)",
+      "remote": false,
+      "boundVariables": {
+        "layoutGrids": [
+          {
+            "alias": {
+              "id": "VariableID:17759:42428",
+              "collection": "📐 Spacing",
+              "name": "lg"
+            }
+          }
+        ]
+      },
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 16,
+          "alignment": "CENTER",
+          "count": 4,
+          "sectionSize": 70,
+          "boundVariables": {
+            "gutterSize": {
+              "alias": {
+                "id": "VariableID:17759:42428",
+                "collection": "📐 Spacing",
+                "name": "lg"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "S:f17251350768464d82a32fe6439ab7ca037ced67,",
+      "key": "f17251350768464d82a32fe6439ab7ca037ced67",
+      "name": "Web/Tablet",
+      "type": "GRID",
+      "description": "grid-cols-8 (Tablet)",
+      "remote": false,
+      "boundVariables": {},
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 16,
+          "alignment": "CENTER",
+          "count": 8,
+          "sectionSize": 72,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:c59212324639f673e5674129c87a00d543a55fc4,",
+      "key": "c59212324639f673e5674129c87a00d543a55fc4",
+      "name": "iOS/Mobile Landscape",
+      "type": "GRID",
+      "description": "grid-cols-8 (75)",
+      "remote": false,
+      "boundVariables": {},
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 16,
+          "alignment": "CENTER",
+          "count": 8,
+          "sectionSize": 75,
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "S:990e827d389c7431fba04af9f040f4a60de180d9,",
+      "key": "990e827d389c7431fba04af9f040f4a60de180d9",
+      "name": "iOS/Mobile Portrait",
+      "type": "GRID",
+      "description": "grid-cols-4",
+      "remote": false,
+      "boundVariables": {
+        "layoutGrids": [
+          {
+            "alias": {
+              "id": "VariableID:17759:42428",
+              "collection": "📐 Spacing",
+              "name": "lg"
+            }
+          }
+        ]
+      },
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 16,
+          "alignment": "CENTER",
+          "count": 4,
+          "sectionSize": 74,
+          "boundVariables": {
+            "gutterSize": {
+              "alias": {
+                "id": "VariableID:17759:42428",
+                "collection": "📐 Spacing",
+                "name": "lg"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "S:b34730272fa32bd9fa6f048a55220e9adf119b8f,",
+      "key": "b34730272fa32bd9fa6f048a55220e9adf119b8f",
+      "name": "iOS/Tablet Portrait",
+      "type": "GRID",
+      "description": "",
+      "remote": false,
+      "boundVariables": {},
+      "layoutGrids": [
+        {
+          "pattern": "COLUMNS",
+          "visible": true,
+          "color": {
+            "r": 1,
+            "g": 0,
+            "b": 0,
+            "a": 0.05000000074505806
+          },
+          "gutterSize": 16,
+          "alignment": "CENTER",
+          "count": 8,
+          "sectionSize": 72,
+          "boundVariables": {}
+        }
+      ]
+    }
+  ]
+}
